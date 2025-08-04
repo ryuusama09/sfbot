@@ -1,0 +1,10 @@
+# — local Ollama
+ollama_url:   "http://localhost:11434/api/chat"
+ollama_model: "phi3"
+
+# — embedding model
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+# — SEC endpoints & cache
+cik_lookup_url: "https://www.sec.gov/files/company_tickers.json"
+cache_dir: "data"
